@@ -1,0 +1,22 @@
+site_name: XO English Corpus & MCP Documentation
+site_description: Technical documentation, empirical corpus benchmarks, and MCP/OpenAPI reference for the 4.84M-sentence XO English multi-register corpus.
+site_url: https://xoenglish-corpus-docs.readthedocs.io/en/latest/
+repo_url: https://github.com/xoenglish/xoenglish-corpus-docs
+repo_name: xoenglish/xoenglish-corpus-docs
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+nav:
+  - Overview: index.md
+  - Corpus Architecture: corpus-architecture.md
+  - Exam Register Stratification: register-stratification.md
+  - Pronoun-Slot Idiom Benchmark: pronoun-slot-benchmark.md
+  - MCP Server & OpenAPI: mcp-and-openapi.md
+  - Classroom OER Workflows: classroom-oer-workflows.md
