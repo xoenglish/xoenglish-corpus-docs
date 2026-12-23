@@ -13,19 +13,28 @@ Traditional learner dictionaries present isolated example sentences without meas
 | **Public Speeches & TED Talks** | 6,520 talks | 1,539,514 | 76,070+ talk segments |
 | **Classic Books & Audiobooks** | 1,178 books | 1,116,203 | 4,106 audio files (27,628+ min) |
 
-## Quick Navigation
+## Quick Navigation & Open Empirical Studies
 
 - **[Corpus Architecture](corpus-architecture.md)** — Subcorpus composition, tokenization, and live API endpoints on [xoenglish.com/corpus/](https://www.xoenglish.com/corpus/).
-- **[Exam Register Stratification](register-stratification.md)** — Empirical comparison of Core-4, IELTS-Only, BEC-Only, and GRE-Only exam headwords ([Exam Vocabulary Browser](https://www.xoenglish.com/browse/exam-vocab/)).
-- **[Pronoun-Slot Idiom Benchmark](pronoun-slot-benchmark.md)** — Quantifying exact-string recall failure across 30 open-slot English idioms ([2,650+ Idiom Phrasebook](https://www.xoenglish.com/phrasebook/)).
+- **[Exam Register Stratification (Paper 2)](register-stratification.md)** — Empirical comparison of Core-4, IELTS-Only, BEC-Only, and GRE-Only exam headwords ([Exam Vocabulary Browser](https://www.xoenglish.com/browse/exam-vocab/)).
+- **[Pronoun-Slot Idiom Benchmark (Paper 2)](pronoun-slot-benchmark.md)** — Quantifying exact-string recall failure across 30 open-slot English idioms ([2,650+ Idiom Phrasebook](https://www.xoenglish.com/phrasebook/)).
+- **[Rhetorical Questions Study (Paper 3)](rhetorical-questions-pragmatics.md)** — Four-register distribution of 24 confrontational and oratorical interrogatives ([On-Site Study](https://www.xoenglish.com/research/rhetorical-questions-pragmatics-corpus-study/) · [Interactive Explorer](https://www.xoenglish.com/tools/rhetorical-questions-explorer/)).
+- **[Everyday Hyperbole Study (Paper 4)](hyperbole-pragmatics.md)** — `1000x` scalar inflation across 24 hyperbolic constructions ([On-Site Study](https://www.xoenglish.com/research/hyperbole-pragmatics-corpus-study/) · [Hyperbole Explorer](https://www.xoenglish.com/tools/hyperbole-pragmatics-explorer/)).
+- **[Screenwriting Metaphors Study (Paper 5)](screenwriting-metaphors-pragmatics.md)** — Conceptual metaphor chains and phrasal wordplay in *Sex and the City* S05E02 ([On-Site Study](https://www.xoenglish.com/research/screenwriting-metaphors-account-giving-study/) · [Sex and the City Study Pack](https://www.xoenglish.com/pack/sex-and-the-city/)).
+- **[Antithesis & Contrastive Rhetoric (Paper 6)](antithesis-contrastive-rhetoric.md)** — Tri-Regime theory of zero-connector polarity vs. literary connectors ([On-Site Study](https://www.xoenglish.com/research/antithesis-contrastive-rhetoric-corpus-study/) · [Antithesis Explorer](https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/)).
+- **[Intergenerational Family Discourse (Paper 7)](intergenerational-family-discourse.md)** — Contractual parenting, spatial privacy, and parentification ([On-Site Study](https://www.xoenglish.com/research/intergenerational-authority-parentification-corpus-study/) · [Desperate Housewives Masterclass Pack](https://www.xoenglish.com/pack/desperate-housewives/)).
 - **[MCP Server & OpenAPI](mcp-and-openapi.md)** — Zero-key integration via `npx -y xoenglish-mcp`, `uvx xoenglish-mcp`, and the [OpenAPI 3.1 schema](https://www.xoenglish.com/openapi-gpt.json).
-- **[Classroom OER Workflows](classroom-oer-workflows.md)** — Ready-to-use lesson routines and [printable ESL worksheets](https://www.xoenglish.com/teachers/).
+- **[Classroom OER Workflows](classroom-oer-workflows.md)** — Ready-to-use lesson routines, [Spoken Study Packs](https://www.xoenglish.com/pack/), and [printable ESL worksheets](https://www.xoenglish.com/teachers/).
 
-## Persistent Academic Identifiers (CC BY 4.0)
+## Persistent Academic Identifiers (12 Official DOIs · CC BY 4.0)
 
-- **Figshare Preprint & Dataset:** [doi:10.6084/m9.figshare.35444551](https://doi.org/10.6084/m9.figshare.35444551)
-- **Knowledge Commons Works (KCWorks):** [doi:10.17613/5zthy-eaf47](https://doi.org/10.17613/5zthy-eaf47)
-- **CERN Zenodo Archive:** [doi:10.5281/zenodo.25446315](https://doi.org/10.5281/zenodo.25446315)
+- **Paper 1 (`XOE-WP-2026-01`):** CERN Zenodo [10.5281/zenodo.25446315](https://doi.org/10.5281/zenodo.25446315)
+- **Paper 2 (`XOE-WP-2026-02`):** Figshare [10.6084/m9.figshare.35444551](https://doi.org/10.6084/m9.figshare.35444551) · KCWorks [10.17613/5zthy-eaf47](https://doi.org/10.17613/5zthy-eaf47)
+- **Paper 3 (`XOE-WP-2026-03`):** CERN Zenodo [10.5281/zenodo.25537340](https://doi.org/10.5281/zenodo.25537340) · KCWorks [10.17613/nr6r8-84x79](https://doi.org/10.17613/nr6r8-84x79) · Figshare [10.6084/m9.figshare.35471269](https://doi.org/10.6084/m9.figshare.35471269)
+- **Paper 4 (`XOE-WP-2026-04`):** KCWorks [10.17613/y8cyt-ebk82](https://doi.org/10.17613/y8cyt-ebk82) · CERN Zenodo [10.5281/zenodo.25552977](https://doi.org/10.5281/zenodo.25552977)
+- **Paper 5 (`XOE-WP-2026-05`):** KCWorks [10.17613/e778z-0b771](https://doi.org/10.17613/e778z-0b771) · CERN Zenodo [10.5281/zenodo.25559307](https://doi.org/10.5281/zenodo.25559307)
+- **Paper 6 (`XOE-WP-2026-06`):** KCWorks [10.17613/1trbt-0kg42](https://doi.org/10.17613/1trbt-0kg42) · CERN Zenodo [10.5281/zenodo.25561475](https://doi.org/10.5281/zenodo.25561475)
+- **Paper 7 (`XOE-WP-2026-07`):** KCWorks [10.17613/x3txv-jyc92](https://doi.org/10.17613/x3txv-jyc92) · CERN Zenodo [10.5281/zenodo.25562870](https://doi.org/10.5281/zenodo.25562870)
 
 ---
 
