@@ -39,3 +39,10 @@ Traditional learner dictionaries present isolated example sentences without meas
 ---
 
 *Maintainer Disclosure: Authored by Owen Lee ([ORCID 0009-0003-8638-2870](https://orcid.org/0009-0003-8638-2870)), creator of [XO English](https://www.xoenglish.com/). All core corpus search, register breakdowns, short educational clips, and worksheets are free with no login required.*
+
+## Latest Release (2026-12-24): Paper #8 (Authorial-Intent & MBWP), 52 Scenarios Hub & Flagship Friends Pack
+
+- **[Working Paper XOE-WP-2026-08: Authorial-Intent Pragmatics & MBWP](https://www.xoenglish.com/research/authorial-intent-mbwp-corpus-study/)** (DOIs: [10.17613/tt5e5-zbk55](https://doi.org/10.17613/tt5e5-zbk55) & [10.5281/zenodo.25588067](https://doi.org/10.5281/zenodo.25588067), Cramer's V = 0.7066) + [Scene Subtext & Role-Play Builder](https://www.xoenglish.com/tools/scene-subtext-roleplay-builder/)
+- **[52 Real-Life Spoken English Scenarios Hub](https://www.xoenglish.com/scenarios/)** & **[14 US & UK AI Speaking Coaches Sandbox](https://www.xoenglish.com/coaches/)**
+- **[Friends (78,424 Lines) Spoken English Master Study Pack](https://www.xoenglish.com/pack/friends/)** & **[Official Firefox Add-on on Mozilla AMO](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)**
+
