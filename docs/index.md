@@ -24,6 +24,7 @@ Traditional learner dictionaries present isolated example sentences without meas
 - **[Antithesis & Contrastive Rhetoric (Paper 6)](antithesis-contrastive-rhetoric.md)** — Tri-Regime theory of zero-connector polarity vs. literary connectors ([On-Site Study](https://www.xoenglish.com/research/antithesis-contrastive-rhetoric-corpus-study/) · [Antithesis Explorer](https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/)).
 - **[Intergenerational Family Discourse (Paper 7)](intergenerational-family-discourse.md)** — Contractual parenting, spatial privacy, and parentification ([On-Site Study](https://www.xoenglish.com/research/intergenerational-authority-parentification-corpus-study/) · [Desperate Housewives Masterclass Pack](https://www.xoenglish.com/pack/desperate-housewives/)).
 - **[MCP Server & OpenAPI](mcp-and-openapi.md)** — Zero-key integration via `npx -y xoenglish-mcp`, `uvx xoenglish-mcp`, and the [OpenAPI 3.1 schema](https://www.xoenglish.com/openapi-gpt.json).
+- **[Open Companion Labs & Reproducibility Mirrors (CC BY 4.0)](open-companion-benchmarks-and-mirrors.md)** — Directory of interactive IELTS/spoken benchmarks, edge syllabus mirrors, archival DOIs, and [52 Real-Life Spoken Scenarios](https://www.xoenglish.com/scenarios/).
 - **[Classroom OER Workflows](classroom-oer-workflows.md)** — Ready-to-use lesson routines, [Spoken Study Packs](https://www.xoenglish.com/pack/), and [printable ESL worksheets](https://www.xoenglish.com/teachers/).
 
 ## Persistent Academic Identifiers (12 Official DOIs · CC BY 4.0)
