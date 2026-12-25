@@ -6,7 +6,7 @@ This directory catalogs all open-access empirical pragmatics workbenches, ESL/EA
 
 1. **[English Movie & TV Show Audio Scripts](https://www.xoenglish.com/browse/tv/)** — Synchronized dialogue concordances across 25 TV series and 518 films.
 2. **[4.84M Multimodal English Corpus Architecture](https://www.xoenglish.com/corpus/)** — Live four-register statistical breakdown and subcorpus methodology.
-3. **[Spoken English TV Series Study Packs](https://www.xoenglish.com/pack/)** — Empirical spoken-vs-written study packs (*Friends*, *Desperate Housewives*, *Sex and the City*).
+3. **[11 Hit TV Series Spoken English Study Packs](https://www.xoenglish.com/pack/)** — Empirical spoken-vs-written study packs (*Modern Family*, *The Big Bang Theory*, *Friends*, *Suits*, *Young Sheldon*, *Billions*, *Downton Abbey*, *Silicon Valley*, *Peaky Blinders*, *Desperate Housewives*, *Sex and the City*).
 4. **[52 Real-Life Spoken English Scenarios](https://www.xoenglish.com/scenarios/)** — Contrastive ESL textbook traps vs. attested native screen dialogue, paired with **[XO Coach Lab 1-on-1 AI Speaking Role-Play](https://coach.xoenglish.com/)**.
 
 ---
