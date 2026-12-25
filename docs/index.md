@@ -46,3 +46,9 @@ Traditional learner dictionaries present isolated example sentences without meas
 - **[52 Real-Life Spoken English Scenarios Hub](https://www.xoenglish.com/scenarios/)** & **[14 US & UK AI Speaking Coaches Sandbox](https://www.xoenglish.com/coaches/)**
 - **[Friends (78,424 Lines) Spoken English Master Study Pack](https://www.xoenglish.com/pack/friends/)** & **[Official Firefox Add-on on Mozilla AMO](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)**
 
+## Active Calibration & Speaking Transfer
+
+- [Daily 60-Second Spoken vs. Written Calibration](https://www.xoenglish.com/quiz/)
+- [Timed Idiom Reflex & Same-Exam PK Arena](https://www.xoenglish.com/pk/)
+- [Spaced-Repetition Cloud Wordbook (Anki Export)](https://www.xoenglish.com/wordbook/)
+- [1-on-1 AI Speaking Coach (IELTS & Business English)](https://coach.xoenglish.com/)
