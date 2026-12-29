@@ -1,5 +1,5 @@
 site_name: XO English Corpus & MCP Documentation
-site_description: Technical documentation, empirical corpus benchmarks, and MCP/OpenAPI reference for the 4.84M-sentence XO English multi-register corpus.
+site_description: Technical documentation, empirical corpus benchmarks, and MCP/OpenAPI reference for the 4.89M-sentence XO English multi-register corpus.
 site_url: https://xoenglish-corpus-docs.readthedocs.io/en/latest/
 repo_url: https://github.com/xoenglish/xoenglish-corpus-docs
 repo_name: xoenglish/xoenglish-corpus-docs
@@ -29,3 +29,4 @@ nav:
   - Spoken Calibration & Idiom Reflex: spoken-calibration-and-idiom-reflex.md
   - Open Companion Labs & Mirrors: open-companion-benchmarks-and-mirrors.md
   - "25-Series Spoken Register Atlas": 25-tv-series-spoken-english-corpus-atlas.md
+  - "Guide Francophone (4,89M Répliques)": fr-registres-489m.md
