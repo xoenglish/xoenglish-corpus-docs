@@ -29,6 +29,10 @@ This directory catalogs all open-access empirical pragmatics workbenches, 11-lan
 ## 2. Multilingual Empirical Register & 500-Phrase Studies (11 Languages)
 
 - **English 500 Spoken Phrases × 11 Languages (`readthedocs.io`)**: [500 Spoken English Idioms Across 11 Native Languages & Exact-Window Video Clips (4.94M)](../500-spoken-phrases-11-languages-video-corpus/)
+- **简体中文 500 短语 4.94M 实证 (`blogspot.com`)**: [494 万句真实影视语料拆解 500 个最高频口语短语](https://xoenglish-corpus.blogspot.com/2026/12/494-500.html)
+- **Español 500 Modismos 4.94M (`mataroa.blog`)**: [500 modismos reales del inglés hablado con clips de series y películas](https://xoenglish.mataroa.blog/blog/500-modismos-reales-del-ingles-hablado-con-clips-de-series-y-peliculas-494-millones-de-frases-sin-registro/)
+- **日本語 500イディオム 4.94M (`github.io`)**: [海外ドラマ・映画494万文から抽出した頻出英語イディオム500選](https://xoenglish.github.io/ja-spoken-idioms-500-494m/)
+- **한국어 500 표현 4.94M (`github.io`)**: [미드·영화 494만 문장 코퍼스 핵심 영어 표현 500선](https://xoenglish.github.io/ko-spoken-idioms-500-494m/)
 - **Español 4.94M Idioms Study (`github.io`)**: [Modismos en series y películas (4,94M diálogos)](https://xoenglish.github.io/es-modismos-series-494m/)
 - **Português 4.94M Idioms Study (`mataroa.blog`)**: [Expressões de séries americanas em 4,94M falas](https://xoenglish.mataroa.blog/blog/expressoes-series-americanas-auditoria-494m-falas/)
 - **日本語 4.94M実写クリップ比較 (`zenn.dev`)**: [海外ドラマ最頻出イディオムと実写音声クリップ比較](https://zenn.dev/xoenglish/articles/590fd2e09be3d5)
