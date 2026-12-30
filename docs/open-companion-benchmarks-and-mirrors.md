@@ -1,13 +1,13 @@
 # Open Companion Benchmarks, Multilingual Studies & Mirrors (CC BY 4.0)
 
-This directory catalogs all open-access empirical pragmatics workbenches, 10-language corpus studies, ESL/EAP teaching companions, archival CERN Zenodo & Knowledge Commons DOI records, official browser extensions, and static reproducibility mirrors built upon the **4,941,945-sentence** multimodal English concordance (**8,267 works**: 29 TV series / 2,630 episodes; 520 feature films; 6,523 public talks; 1,197 classic books).
+This directory catalogs all open-access empirical pragmatics workbenches, 11-language corpus studies, ESL/EAP teaching companions, archival CERN Zenodo & Knowledge Commons DOI records, official browser extensions, and static reproducibility mirrors built upon the **4,941,945-sentence** multimodal English concordance (**8,267 works**: 29 TV series / 2,630 episodes; 518 feature films; 6,523 public talks; 1,197 classic books).
 
 ## Core Reference Pillars
 
-1. **[English Movie & TV Show Audio Scripts](https://www.xoenglish.com/browse/tv/)** — Synchronized dialogue concordances across 29 TV series and 520 films.
-2. **[4.94M Multimodal English Corpus Architecture](https://www.xoenglish.com/corpus/)** — Live four-register statistical breakdown and subcorpus methodology.
-3. **[Hit TV Series Spoken English Study Packs](https://www.xoenglish.com/pack/)** — Empirical spoken-vs-written study packs (*Modern Family*, *The Big Bang Theory*, *Friends*, *Suits*, *Young Sheldon*, *Billions*, *Downton Abbey*, *Severance*, *The White Lotus*).
-4. **[Real-Life Spoken English Scenarios](https://www.xoenglish.com/scenarios/)** — Contrastive ESL textbook traps vs. attested native screen dialogue, paired with **[XO Coach Lab 1-on-1 AI Speaking Role-Play](https://coach.xoenglish.com/)**.
+1. **[500 Spoken English Idioms Video Hub (11 Native Languages)](https://www.xoenglish.com/phrasebook/top-spoken/)** — 5,511 static pages pairing 500 high-frequency spoken idioms with 5 exact-window clips and zero-login bilingual context ([中文枢纽](https://www.xoenglish.com/zh-hans/phrase/)).
+2. **[4.94M Multimodal English Corpus Architecture](https://www.xoenglish.com/corpus/)** — Live four-register statistical breakdown across 29 TV series, 518 films, 6,523 talks, and 1,197 books.
+3. **[45-Second Real-Clip Blind Listening Challenge](https://www.xoenglish.com/quiz/)** — Zero-login auditory benchmark drawn directly from authentic TV dialogue.
+4. **[Hit TV Series Spoken English Study Packs](https://www.xoenglish.com/pack/)** & **[52 Spoken English Scenarios](https://www.xoenglish.com/scenarios/)**, paired with **[XO Coach Lab](https://coach.xoenglish.com/)**.
 
 ---
 
@@ -26,8 +26,12 @@ This directory catalogs all open-access empirical pragmatics workbenches, 10-lan
 - **GitHub Pages Atlases (`github.io`)**: [3,677 Spoken Idioms Video Atlas](https://xoenglish.github.io/en-spoken-idioms-gz-atlas/) · [16-Pair Spoken Idiom Reflex Calibration](https://xoenglish.github.io/spoken-idiom-reflex-calibration/) · [100-Word Exam Vocabulary Register Study](https://xoenglish.github.io/exam-vocab-register-study/) · [Open Companion Registry](https://xoenglish.github.io/open-companion-benchmarks/)
 - **Neocities Classroom Hub (`neocities.org`)**: [5 No-Prep ESL Pragmatics Classroom Routines](https://xoenglish.neocities.org/)
 
-## 2. Multilingual Empirical Register Studies (10 Languages)
+## 2. Multilingual Empirical Register & 500-Phrase Studies (11 Languages)
 
+- **English 500 Spoken Phrases × 11 Languages (`readthedocs.io`)**: [500 Spoken English Idioms Across 11 Native Languages & Exact-Window Video Clips (4.94M)](../500-spoken-phrases-11-languages-video-corpus/)
+- **Español 4.94M Idioms Study (`github.io`)**: [Modismos en series y películas (4,94M diálogos)](https://xoenglish.github.io/es-modismos-series-494m/)
+- **Português 4.94M Idioms Study (`mataroa.blog`)**: [Expressões de séries americanas em 4,94M falas](https://xoenglish.mataroa.blog/blog/expressoes-series-americanas-auditoria-494m-falas/)
+- **日本語 4.94M実写クリップ比較 (`zenn.dev`)**: [海外ドラマ最頻出イディオムと実写音声クリップ比較](https://zenn.dev/xoenglish/articles/590fd2e09be3d5)
 - **Deutsch (`github.io`)**: [Empirische Register-Analyse über 4,89M englische Sätze](https://xoenglish.github.io/de-englisch-serien-korpus-489m/)
 - **Русский (`github.io`)**: [Эмпирический анализ 4,89 млн английских предложений](https://xoenglish.github.io/ru-korpus-angliyskogo-serialy-489m/)
 - **العربية (`github.io`)**: [تحليل تطبيقي لـ 4.89 مليون جملة إنجليزية](https://xoenglish.github.io/ar-english-tv-corpus-489m/)
